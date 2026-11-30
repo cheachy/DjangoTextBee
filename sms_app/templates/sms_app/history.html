@@ -1,0 +1,63 @@
+{% extends 'sms_app/base.html' %}
+{% block title %}History{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Mail log</h1>
+  <p>Every sending attempt, including the ones that failed and why.</p>
+</div>
+
+<section class="card">
+  <div class="card-head">
+    <h2>Message history</h2>
+    <form method="get" class="filter">
+      <label for="status" class="sr-only">Filter by status</label>
+      <select name="status" id="status" onchange="this.form.submit()">
+        <option value="">All statuses</option>
+        {% for value, label in status_choices %}
+          <option value="{{ value }}" {% if value == status_filter %}selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+      <noscript><button class="btn btn-small">Filter</button></noscript>
+    </form>
+  </div>
+
+  <p class="ledger" aria-label="Totals">
+    <span><b>{{ stats.total }}</b>posted</span>
+    <span class="ok"><b>{{ stats.submitted }}</b>submitted</span>
+    <span class="bad"><b>{{ stats.failed }}</b>not submitted</span>
+  </p>
+  <p class="note">"Submitted" means TextBee accepted the message for sending. It does not confirm delivery: check the recipient's phone.</p>
+
+  {% if messages_list %}
+  <div class="table-wrap log-wrap">
+    <table class="log">
+      <thead>
+        <tr><th>When</th><th>To</th><th>Message</th><th>Parts</th><th>Provider</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        {% for m in messages_list %}
+        <tr>
+          <td class="nowrap when">{{ m.created_at|date:"M j, g:i A" }}</td>
+          <td class="nowrap to">
+            <span class="mono">{{ m.recipient }}</span>
+            {% with name=m.contact_name %}{% if name %}<br><small class="muted">{{ name }}</small>{% endif %}{% endwith %}
+          </td>
+          <td class="msg">{{ m.body|truncatechars:90 }}
+            {% if m.error %}<br><small class="error">{{ m.error }}</small>{% endif %}</td>
+          <td class="num parts">{{ m.segments }}</td>
+          <td class="prov">{{ m.provider|default:"-" }}</td>
+          <td class="status"><span class="badge badge-{{ m.status }}">{{ m.get_status_display }}</span></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+    <div class="empty">
+      <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+      <p>{% if status_filter %}No messages with this status.{% else %}Nothing here yet.{% endif %} <a class="link" href="{% url 'sms_app:compose' %}">Send an SMS</a></p>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

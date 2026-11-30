@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "title": "Design System: TextDash",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Airmail Navy Ink",
+        "canonical": "#1b2a5e",
+        "oklch": "oklch(30.5% 0.095 268)",
+        "tonalRamp": [
+          "#030724",
+          "#172247",
+          "#303f6d",
+          "#4b5f94",
+          "#6b80b9",
+          "#90a4d8",
+          "#b6c8f8",
+          "#ddeeff"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Letter Text",
+        "canonical": "#26325a",
+        "oklch": "oklch(32.8% 0.073 269)",
+        "tonalRamp": [
+          "#05091e",
+          "#1b233f",
+          "#354063",
+          "#515f89",
+          "#7281ac",
+          "#95a4cd",
+          "#bbc8ed",
+          "#e2eeff"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Pencil Grey-Blue",
+        "canonical": "#5d6889",
+        "oklch": "oklch(52.1% 0.054 270)",
+        "tonalRamp": [
+          "#060a1a",
+          "#1d2439",
+          "#38415b",
+          "#56607f",
+          "#7681a2",
+          "#9aa4c3",
+          "#bfc9e4",
+          "#e5eeff"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool Ground",
+        "canonical": "#f6f7fb",
+        "oklch": "oklch(97.7% 0.005 275)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242528",
+          "#414245",
+          "#606164",
+          "#818286",
+          "#a4a5a8",
+          "#c8c9cd",
+          "#edeef2"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Envelope Stock",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e3e6f0",
+        "oklch": "oklch(92.6% 0.014 273)",
+        "tonalRamp": [
+          "#090b11",
+          "#23252c",
+          "#3f424a",
+          "#5e6169",
+          "#7f828b",
+          "#a2a5ae",
+          "#c6c9d2",
+          "#ebeef8"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Ruled Line",
+        "canonical": "#cbd2e4",
+        "oklch": "oklch(86.4% 0.026 269)",
+        "tonalRamp": [
+          "#070b16",
+          "#202532",
+          "#3c4250",
+          "#5b6171",
+          "#7c8293",
+          "#9ea5b6",
+          "#c2c9db",
+          "#e7eeff"
+        ]
+      },
+      "airmail-red": {
+        "role": "secondary",
+        "displayName": "Airmail Red",
+        "canonical": "#d62839",
+        "oklch": "oklch(57.0% 0.207 23)",
+        "tonalRamp": [
+          "#300000",
+          "#5a0000",
+          "#87000d",
+          "#b70627",
+          "#df3f48",
+          "#ff7171",
+          "#ff9e9a",
+          "#ffcac5"
+        ]
+      },
+      "airmail-blue": {
+        "role": "tertiary",
+        "displayName": "Airmail Blue",
+        "canonical": "#4361ee",
+        "oklch": "oklch(55.6% 0.214 269)",
+        "tonalRamp": [
+          "#060043",
+          "#0e0b70",
+          "#1f2ea0",
+          "#364fd2",
+          "#5274fa",
+          "#779cff",
+          "#9fc3ff",
+          "#c9ebff"
+        ]
+      },
+      "ok": {
+        "role": "status",
+        "displayName": "Submitted Green",
+        "canonical": "#1d7347",
+        "oklch": "oklch(49.4% 0.107 156)",
+        "tonalRamp": [
+          "#001201",
+          "#003013",
+          "#03502d",
+          "#247248",
+          "#499468",
+          "#74b68d",
+          "#9fd9b4",
+          "#cafddc"
+        ]
+      },
+      "ok-soft": {
+        "role": "status",
+        "displayName": "Submitted Wash",
+        "canonical": "#e8f4ed",
+        "oklch": "oklch(95.6% 0.016 161)",
+        "tonalRamp": [
+          "#060d09",
+          "#1f2822",
+          "#3b453f",
+          "#5a645e",
+          "#7b857f",
+          "#9da8a2",
+          "#c1ccc6",
+          "#e6f2eb"
+        ]
+      },
+      "bad": {
+        "role": "status",
+        "displayName": "Not-Submitted Red",
+        "canonical": "#c01f31",
+        "oklch": "oklch(52.3% 0.193 22)",
+        "tonalRamp": [
+          "#2e0000",
+          "#570000",
+          "#840013",
+          "#b21b2c",
+          "#da474d",
+          "#fb7675",
+          "#ffa19e",
+          "#ffcdc8"
+        ]
+      },
+      "bad-soft": {
+        "role": "status",
+        "displayName": "Not-Submitted Wash",
+        "canonical": "#fdecee",
+        "oklch": "oklch(95.7% 0.019 9)",
+        "tonalRamp": [
+          "#120809",
+          "#2d2123",
+          "#4b3e40",
+          "#6b5d5f",
+          "#8d7e80",
+          "#b0a0a2",
+          "#d5c4c6",
+          "#fbeaec"
+        ]
+      },
+      "info-soft": {
+        "role": "neutral",
+        "displayName": "Info Wash",
+        "canonical": "#eef1fc",
+        "oklch": "oklch(95.9% 0.015 274)",
+        "tonalRamp": [
+          "#090b12",
+          "#23252d",
+          "#3f424a",
+          "#5e616a",
+          "#7f828c",
+          "#a2a5af",
+          "#c6c9d3",
+          "#ebeef9"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page and envelope headings."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Card titles."
+      },
+      "title": {
+        "displayName": "Ledger Figure",
+        "purpose": "Ledger totals in the History head."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All reading text; 700 for labels and alerts."
+      },
+      "label": {
+        "displayName": "Stamp Label",
+        "purpose": "Uppercase rubber-stamp status badges only."
+      },
+      "mono": {
+        "displayName": "Typewritten Address",
+        "purpose": "Phone numbers and counters only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "paper-lift",
+        "value": "0 1px 2px rgba(27, 42, 94, .06), 0 8px 24px -12px rgba(27, 42, 94, .18)",
+        "purpose": "Every card."
+      },
+      {
+        "name": "ink-press",
+        "value": "0 1px 2px rgba(27, 42, 94, .2), 0 6px 16px -8px rgba(27, 42, 94, .55)",
+        "purpose": "Primary and send buttons at rest."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 4px rgba(67, 97, 238, .16)",
+        "purpose": "Focused boxed fields."
+      }
+    ],
+    "motion": [
+      {
+        "name": "stamp",
+        "value": "0.6s cubic-bezier(.16, 1, .3, 1); rotate(-12deg) scale(1.7) to scale(1), opacity 0 to 1",
+        "purpose": "Mini postmark stamping into the success alert."
+      },
+      {
+        "name": "state",
+        "value": "0.15s to 0.2s, default easing",
+        "purpose": "Button, nav, field and counter-cell color transitions; 1px press on active."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition: none",
+        "purpose": "All motion off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "960px",
+        "purpose": "Two-column grids collapse; top bar wraps."
+      },
+      {
+        "name": "compact",
+        "value": "560px",
+        "purpose": "Small postmark, stacked recipient row, full-width send, History rows reflow into entries."
+      }
+    ],
+    "chevron": {
+      "value": "repeating-linear-gradient(135deg, #d62839 0 16px, #fff 16px 22px, #1b2a5e 22px 38px, #fff 38px 44px)",
+      "placements": [
+        "shell strip 10px",
+        "compose envelope top edge 7px"
+      ]
+    },
+    "focus": {
+      "value": "outline: 3px solid #4361ee; outline-offset: 2px",
+      "purpose": "Global :focus-visible."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Navy ink pill for the one primary action on a screen.",
+      "html": "<button class=\"ds-btn\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21.5 2.5 10.5 13.5\"/><path d=\"M21.5 2.5 14.5 21.5l-4-8-8-4 19-7z\"/></svg> Send SMS</button>",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:.85rem 1.6rem;font:700 1rem var(--font);cursor:pointer;box-shadow:0 1px 2px rgba(27,42,94,.2),0 6px 16px -8px rgba(27,42,94,.55);transition:background-color .2s,transform .15s;} .ds-btn:hover{background:#14204b;} .ds-btn:active{transform:translateY(1px);} .ds-btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px;} .ds-btn:disabled{background:#7d87a8;box-shadow:none;cursor:progress;}"
+    },
+    {
+      "name": "Ghost Danger Button",
+      "kind": "button",
+      "refersTo": "button-ghost-danger",
+      "description": "Small outlined destructive action, used for deleting a contact.",
+      "html": "<button class=\"ds-btn-ghost\">Delete</button>",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-btn-ghost{background:transparent;color:var(--bad);border:1.5px solid #ecc3c8;border-radius:999px;padding:.45rem .95rem;font:700 .9rem var(--font);cursor:pointer;transition:background-color .2s;} .ds-btn-ghost:hover{background:var(--bad-soft);} .ds-btn-ghost:focus-visible{outline:3px solid var(--blue);outline-offset:2px;}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Boxed field for messages, names and selects; blue border and halo on focus.",
+      "html": "<label class=\"ds-field\"><span>Message</span><textarea class=\"ds-input\" placeholder=\"Type your message...\"></textarea></label>",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-field{display:block;font-family:var(--font);color:var(--text);} .ds-field span{display:block;font-weight:700;color:var(--ink);margin-bottom:.45rem;} .ds-input{width:100%;min-height:120px;background:var(--paper);border:1.5px solid var(--line-strong);border-radius:8px;padding:.75rem .9rem;font:17px/1.55 var(--font);color:var(--text);caret-color:var(--red);transition:border-color .15s,box-shadow .15s;} .ds-input::placeholder{color:#646f8f;} .ds-input:hover{border-color:#aab3cc;} .ds-input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(67,97,238,.16);}"
+    },
+    {
+      "name": "Address Line",
+      "kind": "input",
+      "refersTo": "input-address-line",
+      "description": "The recipient phone field: typewritten mono on a navy underline, no box.",
+      "html": "<input class=\"ds-address\" value=\"09171234567\" aria-label=\"Recipient phone number\">",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-address{width:100%;font-family:var(--mono);font-size:1.35rem;letter-spacing:.02em;color:var(--ink);border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:.45rem .1rem;background:transparent;caret-color:var(--red);} .ds-address:focus{outline:none;border-bottom-color:var(--blue);box-shadow:0 2px 0 0 var(--blue);}"
+    },
+    {
+      "name": "Top Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Chevron strip over a white bar with wordmark and pill links.",
+      "html": "<div class=\"ds-chev\"></div><nav class=\"ds-nav\"><a class=\"ds-brand\">TextDash</a><a class=\"ds-link ds-active\" aria-current=\"page\" href=\"#\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21.5 2.5 10.5 13.5\"/><path d=\"M21.5 2.5 14.5 21.5l-4-8-8-4 19-7z\"/></svg> Send SMS</a><a class=\"ds-link\" href=\"#\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.5\"/><path d=\"M3.5 3.5v5h5\"/><path d=\"M12 7.5V12l3 2\"/></svg> History</a></nav>",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-chev{height:10px;background:var(--chevron);} .ds-nav{display:flex;align-items:center;gap:.25rem;background:var(--paper);border-bottom:1px solid var(--line);padding:0 24px;min-height:68px;font-family:var(--font);} .ds-brand{font:800 1.45rem var(--display);letter-spacing:-.03em;color:var(--ink);margin-right:2rem;} .ds-link{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem .9rem;border-radius:999px;color:var(--muted);font-weight:700;text-decoration:none;transition:background-color .2s,color .2s;} .ds-link:hover{color:var(--ink);background:var(--ground);} .ds-link.ds-active{color:var(--ink);background:var(--info-soft);} .ds-link:focus-visible{outline:3px solid var(--blue);outline-offset:2px;}"
+    },
+    {
+      "name": "Status Stamps",
+      "kind": "chip",
+      "refersTo": "badge-submitted",
+      "description": "Outlined uppercase rubber-stamp status labels; only Submitted and Not submitted.",
+      "html": "<span class=\"ds-stamp ds-ok\">Submitted</span> <span class=\"ds-stamp ds-bad\">Not submitted</span>",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-stamp{display:inline-block;font:800 .72rem var(--display);letter-spacing:.1em;text-transform:uppercase;padding:.2rem .5rem;border:2px solid currentColor;border-radius:3px;white-space:nowrap;} .ds-ok{color:var(--ok);} .ds-bad{color:var(--bad);}"
+    },
+    {
+      "name": "Envelope Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White stock card with the airmail chevron edge and dated postmark; the compose surface only.",
+      "html": "<section class=\"ds-env\"><div class=\"ds-pm\"><svg viewBox=\"0 0 120 120\" width=\"118\" height=\"118\" aria-hidden=\"true\"><defs><path id=\"ds-pm-arc\" d=\"M60 60 m-41 0 a41 41 0 1 1 82 0 a41 41 0 1 1 -82 0\"/></defs><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"60\" r=\"33\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text font-size=\"10.5\" letter-spacing=\"2.2\" fill=\"currentColor\"><textPath href=\"#ds-pm-arc\" startOffset=\"2%\">TEXTDASH · PILIPINAS · SMS ·</textPath></text><text x=\"60\" y=\"59\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">NOV 30</text><text x=\"60\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">2026</text></svg></div><h1>Send an SMS</h1><p>Messages are sent through the TextBee SMS gateway.</p></section>",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-env{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 2px rgba(27,42,94,.06),0 8px 24px -12px rgba(27,42,94,.18);padding:40px 28px 28px;font:17px/1.55 var(--font);color:var(--muted);min-height:170px;} .ds-env::before{content:'';position:absolute;inset:0 0 auto 0;height:7px;background:var(--chevron);} .ds-env h1{font:800 2.2rem/1.1 var(--display);letter-spacing:-.025em;color:var(--ink);margin:0 0 .4rem;max-width:calc(100% - 140px);} .ds-env p{margin:0;max-width:calc(100% - 140px);} .ds-pm{position:absolute;top:22px;right:24px;width:118px;height:118px;color:var(--red);transform:rotate(-11deg);font-family:var(--display);font-weight:700;}"
+    },
+    {
+      "name": "Postmarked Success Alert",
+      "kind": "custom",
+      "refersTo": "alert-success",
+      "description": "Success alert that a mini postmark stamps into after a send.",
+      "html": "<div class=\"ds-alert\">Message submitted to TextBee.<span class=\"ds-mini\"><svg viewBox=\"0 0 120 120\" width=\"62\" height=\"62\" aria-hidden=\"true\"><defs><path id=\"ds-pmm\" d=\"M60 60 m-40 0 a40 40 0 1 1 80 0 a40 40 0 1 1 -80 0\"/></defs><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"60\" r=\"31\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text font-size=\"12.5\" letter-spacing=\"2\" fill=\"currentColor\"><textPath href=\"#ds-pmm\">SUBMITTED · TEXTDASH ·</textPath></text><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-size=\"17\" fill=\"currentColor\">NOV 30</text></svg></span></div>",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-alert{display:flex;align-items:center;gap:1rem;border:1px solid #bfe0cc;border-radius:10px;padding:.95rem 1.15rem;font:700 17px var(--font);background:var(--ok-soft);color:#155c37;} .ds-mini{margin-left:auto;flex:none;width:62px;height:62px;margin-block:-.6rem;font-family:var(--display);font-weight:700;transform:rotate(-12deg);animation:ds-stamp .6s cubic-bezier(.16,1,.3,1) both;} @keyframes ds-stamp{from{transform:rotate(-12deg) scale(1.7);opacity:0;}to{transform:rotate(-12deg) scale(1);opacity:1;}} @media (prefers-reduced-motion:reduce){.ds-mini{animation:none;}}"
+    },
+    {
+      "name": "Ledger Line",
+      "kind": "custom",
+      "refersTo": "typography.title",
+      "description": "History totals as one line of figures and words, not stat cards.",
+      "html": "<p class=\"ds-ledger\"><span><b>12</b>posted</span><span class=\"ok\"><b>9</b>submitted</span><span class=\"bad\"><b>3</b>not submitted</span></p>",
+      "css": ":host{--ground:#f6f7fb;--paper:#fff;--ink:#1b2a5e;--text:#26325a;--muted:#5d6889;--line:#e3e6f0;--line-strong:#cbd2e4;--red:#d62839;--blue:#4361ee;--ok:#1d7347;--ok-soft:#e8f4ed;--bad:#c01f31;--bad-soft:#fdecee;--info-soft:#eef1fc;--display:'Bricolage Grotesque','Segoe UI',sans-serif;--font:'Atkinson Hyperlegible','Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--chevron:repeating-linear-gradient(135deg,#d62839 0 16px,#fff 16px 22px,#1b2a5e 22px 38px,#fff 38px 44px);} .ds-ledger{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin:0;font:700 17px var(--font);color:var(--muted);} .ds-ledger b{font:800 1.35rem var(--display);color:var(--ink);font-variant-numeric:tabular-nums;margin-right:.3rem;} .ds-ledger .ok b{color:var(--ok);} .ds-ledger .bad b{color:var(--bad);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Airmail Letter",
+    "overview": "Every SMS is posted like airmail: addressed, stamped, postmarked. The interface is white envelope stock laid on a cool off-white ground, edged with the red-and-navy airmail chevron, written in navy ink. The send screen is one addressed envelope (To, Message, Post); History is a mail log; Contacts is an address book. The world refuses both the chat-bubble messenger clone and the grey admin dashboard.\n\nDensity is calm and legible to a grader in seconds: one primary action per screen, generous card padding, a 17px body. Postal objects carry the meaning, not decoration. The round dated postmark marks the envelope, the uppercase rubber-stamp labels carry honest status (\"Submitted\" / \"Not submitted\", never \"Delivered\"), and a monospace address line holds the phone number. The system is light-only by the owner's request; there is no dark theme.",
+    "keyCharacteristics": [
+      "White paper cards on a cool ground, navy ink, airmail red reserved for postal marks.",
+      "The patterned airmail chevron appears in exactly two places: the 10px shell strip and the top edge of the compose envelope.",
+      "Signature move: a live-dated round postmark on the envelope, echoed by a mini postmark that stamps into the success alert.",
+      "Status as outlined rubber stamps in uppercase display type.",
+      "Monospace only for phone numbers and counters."
+    ],
+    "rules": [
+      {
+        "name": "The Postal Red Rule",
+        "body": "Airmail red belongs to postal marks (chevron, postmark, caret, over-limit warnings). Errors use the separate bad red; the two are never interchanged.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Chevrons Rule",
+        "body": "The patterned chevron (red, white, navy, white at 135deg) appears only on the shell strip (10px) and the compose envelope's top edge (7px). Other cards stay plain white stock.",
+        "section": "colors"
+      },
+      {
+        "name": "The Typewritten Address Rule",
+        "body": "JetBrains Mono is for phone numbers and counters only. Never use it for headings, labels or prose.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stamp Case Rule",
+        "body": "Uppercase tracked type is reserved for status stamps and the text inside postmarks. Nothing else gets uppercase.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Paper Rule",
+        "body": "Shadows are diffuse and navy-tinted, never black and never hard-offset.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the system light-only: cool ground (#f6f7fb), white stock, navy ink.",
+      "Do carry status with the outlined rubber-stamp label and only the words \"Submitted\" and \"Not submitted\".",
+      "Do set phone numbers and counters in JetBrains Mono with tabular numerals.",
+      "Do keep the postmark dated live and let the mini postmark stamp only into the success alert after a send.",
+      "Do show totals as a ledger line of figures and words.",
+      "Do reflow the History table into stacked entries at 560px and below."
+    ],
+    "donts": [
+      "Don't call a message \"Delivered\" or style any state as delivery.",
+      "Don't add the patterned chevron to any surface beyond the shell strip and the compose envelope.",
+      "Don't build chat bubbles or a grey admin dashboard with stat cards.",
+      "Don't use airmail red for errors or body text, or airmail blue for anything but focus.",
+      "Don't use black or hard-offset shadows.",
+      "Don't add a dark theme."
+    ]
+  }
+}

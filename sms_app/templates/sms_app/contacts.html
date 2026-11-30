@@ -1,0 +1,62 @@
+{% extends 'sms_app/base.html' %}
+{% block title %}Contacts{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1>Address book</h1>
+  <p>Save numbers once, then pick them when you send.</p>
+</div>
+
+<div class="grid-compose">
+  <section class="card">
+    <h2>Contacts</h2>
+    {% if contacts %}
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Name</th><th>Phone</th><th><span class="sr-only">Actions</span></th></tr></thead>
+        <tbody>
+          {% for c in contacts %}
+          <tr>
+            <td><strong>{{ c.name }}</strong></td>
+            <td class="mono nowrap">{{ c.phone }}</td>
+            <td>
+              <div class="actions">
+                <a class="btn btn-small" href="{% url 'sms_app:compose' %}?contact={{ c.pk }}">
+                  <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg> Message</a>
+                <form method="post" action="{% url 'sms_app:delete_contact' c.pk %}">
+                  {% csrf_token %}
+                  <button class="btn btn-small btn-ghost">Delete</button>
+                </form>
+              </div>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+      <div class="empty">
+        <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>
+        <p>No contacts yet. Add one to pick it quickly when sending.</p>
+      </div>
+    {% endif %}
+  </section>
+
+  <aside class="side">
+    <div class="card">
+      <h2>Add contact</h2>
+      <form method="post" novalidate>
+        {% csrf_token %}
+        {% for field in form %}
+          <div class="field {% if field.errors %}has-error{% endif %}">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {{ field }}
+            {% for e in field.errors %}<p class="error">{{ e }}</p>{% endfor %}
+          </div>
+        {% endfor %}
+        <button type="submit" class="btn">Save contact</button>
+      </form>
+    </div>
+  </aside>
+</div>
+{% endblock %}

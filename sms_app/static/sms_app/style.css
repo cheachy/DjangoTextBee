@@ -1,0 +1,265 @@
+/* TextDash: "Airmail Letter" world. White envelope stock, airmail chevrons, postmarks. */
+:root {
+  color-scheme: light;
+  --ground: #f6f7fb;
+  --paper: #ffffff;
+  --ink: #1b2a5e;          /* navy: headings, primary buttons */
+  --text: #26325a;         /* body text */
+  --muted: #5d6889;        /* secondary text, 5.6:1 on white */
+  --line: #e3e6f0;
+  --line-strong: #cbd2e4;
+  --red: #d62839;          /* airmail red, postmarks */
+  --blue: #4361ee;         /* airmail blue, focus */
+  --ok: #1d7347;
+  --ok-soft: #e8f4ed;
+  --bad: #c01f31;
+  --bad-soft: #fdecee;
+  --info-soft: #eef1fc;
+  --radius: 10px;
+  --shadow: 0 1px 2px rgba(27, 42, 94, .06), 0 8px 24px -12px rgba(27, 42, 94, .18);
+  --display: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --font: "Atkinson Hyperlegible", "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --chevron: repeating-linear-gradient(135deg,
+    var(--red) 0 16px, #fff 16px 22px, var(--ink) 22px 38px, #fff 38px 44px);
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scrollbar-color: var(--line-strong) var(--ground); }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+  font: 17px/1.55 var(--font);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+::selection { background: #dfe5fb; color: var(--ink); }
+input, textarea, select, button { font: inherit; color: inherit; caret-color: var(--red); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+
+h1, h2 { font-family: var(--display); color: var(--ink); text-wrap: balance; }
+h1 { font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.4rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.1; margin: 0 0 .4rem; }
+h2 { font-size: 1.2rem; font-weight: 700; letter-spacing: -.01em; margin: 0 0 1rem; }
+p { margin: 0; }
+a { color: var(--ink); text-underline-offset: 3px; }
+.muted { color: var(--muted); }
+.small { font-size: .9rem; }
+.mono { font-family: var(--mono); font-size: .88em; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.nowrap { white-space: nowrap; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Shell ---------- */
+.chevron { height: 10px; background: var(--chevron); }
+.topbar {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  padding: 0 clamp(16px, 4vw, 56px);
+  min-height: 68px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: .55rem;
+  font-family: var(--display); font-weight: 800; font-size: 1.45rem; letter-spacing: -.03em;
+  color: var(--ink); text-decoration: none;
+}
+.brand .icon { width: 26px; height: 26px; color: var(--red); stroke-width: 2; }
+.topbar nav { display: flex; gap: .25rem; flex-wrap: wrap; }
+.topbar nav a {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .55rem .9rem; border-radius: 999px;
+  color: var(--muted); font-weight: 700; text-decoration: none;
+  transition: background-color .2s, color .2s;
+}
+.topbar nav a:hover { color: var(--ink); background: var(--ground); }
+.topbar nav a.active { color: var(--ink); background: var(--info-soft); }
+.topbar nav .icon { width: 18px; height: 18px; }
+
+.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: clamp(24px, 4vw, 48px) clamp(16px, 4vw, 56px) 64px; flex: 1; }
+.footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 24px 16px 32px; }
+.page-head { margin-bottom: 1.75rem; }
+.page-head p { color: var(--muted); }
+
+/* ---------- Cards: white stock; an envelope carries the airmail edge ---------- */
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: clamp(20px, 3vw, 32px);
+  position: relative;
+}
+.envelope { padding-top: clamp(30px, 3.5vw, 42px); overflow: hidden; }
+.envelope::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 7px; background: var(--chevron);
+}
+.side { display: grid; gap: 24px; align-content: start; }
+.grid-compose { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 28px; align-items: start; }
+.card-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: .75rem; }
+.card-head h2 { margin: 0; }
+
+/* Postmark: the signature mark */
+.postmark { position: absolute; top: 22px; right: 24px; width: 118px; height: 118px; color: var(--red); transform: rotate(-11deg); pointer-events: none; }
+.postmark svg { width: 100%; height: 100%; overflow: visible; }
+.postmark text { fill: currentColor; font-family: var(--display); font-weight: 700; }
+.envelope h1 { max-width: calc(100% - 140px); }
+.envelope .lede { max-width: calc(100% - 200px); }
+.lede { color: var(--muted); margin-bottom: 1.75rem; }
+
+/* ---------- Forms ---------- */
+.field { margin-bottom: 1.4rem; }
+.field label { display: block; font-weight: 700; color: var(--ink); margin-bottom: .45rem; }
+input[type=text], input:not([type]), textarea, select {
+  width: 100%;
+  background: var(--paper);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 8px;
+  padding: .75rem .9rem;
+  transition: border-color .15s, box-shadow .15s;
+}
+input::placeholder, textarea::placeholder { color: #646f8f; }
+input:hover, textarea:hover, select:hover { border-color: #aab3cc; }
+input:focus, textarea:focus, select:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 4px rgba(67, 97, 238, .16); }
+#id_recipient {
+  font-family: var(--mono); font-size: 1.35rem; letter-spacing: .02em; color: var(--ink);
+  border: 0; border-bottom: 2px solid var(--ink); border-radius: 0; padding: .45rem .1rem; background: transparent;
+}
+#id_recipient:focus { box-shadow: 0 2px 0 0 var(--blue); border-bottom-color: var(--blue); }
+.has-error #id_recipient { border-bottom-color: var(--bad); background: transparent; }
+textarea { resize: vertical; min-height: 170px; line-height: 1.55; }
+select { appearance: none; padding-right: 2.4rem; cursor: pointer;
+  background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235d6889' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E") no-repeat right .9rem center; }
+.recipient-row { display: flex; gap: .6rem; }
+.recipient-row select { width: auto; min-width: 150px; }
+.hint { display: block; color: var(--muted); font-size: .88rem; margin-top: .4rem; }
+.has-error input, .has-error textarea { border-color: var(--bad); background: #fffafa; }
+.error { color: var(--bad); font-size: .92rem; font-weight: 700; margin: .4rem 0 0; }
+td .error { font-weight: 400; font-size: .88rem; }
+
+/* Counter readout with SMS-part cells */
+.counter {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+  margin-top: .55rem; font-family: var(--mono); font-size: .82rem; color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.counter .parts { display: inline-flex; align-items: center; gap: .5rem; }
+.cells { display: inline-flex; gap: 4px; }
+.cells i { width: 22px; height: 8px; border-radius: 2px; background: var(--line); transition: background-color .2s; }
+.cells i.on { background: var(--ink); }
+.counter.over .cells i.on { background: var(--red); }
+.counter .unicode { color: var(--red); }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+  background: var(--ink); color: #fff; border: 0; border-radius: 999px;
+  padding: .85rem 1.6rem; font-weight: 700; font-size: 1rem; text-decoration: none; cursor: pointer;
+  transition: background-color .2s, transform .15s, box-shadow .2s;
+  box-shadow: 0 1px 2px rgba(27, 42, 94, .2), 0 6px 16px -8px rgba(27, 42, 94, .55);
+}
+.btn:hover { background: #14204b; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { background: #7d87a8; cursor: progress; box-shadow: none; }
+.btn .icon { width: 18px; height: 18px; }
+.btn-send { padding: 1rem 1.9rem; font-size: 1.05rem; }
+.btn-small { padding: .45rem .95rem; font-size: .9rem; box-shadow: none; }
+.btn-ghost { background: transparent; color: var(--bad); border: 1.5px solid #ecc3c8; box-shadow: none; }
+.btn-ghost:hover { background: var(--bad-soft); }
+.form-foot { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.form-foot .muted { font-size: .9rem; }
+
+/* ---------- Alerts (postmarked on success) ---------- */
+.alerts { display: grid; gap: 12px; margin-bottom: 24px; }
+.alert {
+  display: flex; align-items: center; gap: 1rem;
+  border: 1px solid; border-radius: var(--radius); padding: .95rem 1.15rem; font-weight: 700;
+  background: var(--info-soft); border-color: #d3daf5; color: var(--ink);
+}
+.alert-success { background: var(--ok-soft); border-color: #bfe0cc; color: #155c37; }
+.alert-error { background: var(--bad-soft); border-color: #f2c3c8; color: #9b1828; }
+.alert .postmark-mini {
+  margin-left: auto; flex: none; width: 62px; height: 62px; margin-block: -.6rem; color: currentColor;
+  transform: rotate(-12deg); animation: stamp .6s cubic-bezier(.16, 1, .3, 1) both;
+}
+.postmark-mini svg { width: 100%; height: 100%; overflow: visible; }
+.postmark-mini text { fill: currentColor; font-family: var(--display); font-weight: 700; }
+@keyframes stamp { from { transform: rotate(-12deg) scale(1.7); opacity: 0; } to { transform: rotate(-12deg) scale(1); opacity: 1; } }
+
+/* ---------- Status marks: rubber stamps ---------- */
+.badge {
+  display: inline-block; font-family: var(--display); font-weight: 800; font-size: .72rem; letter-spacing: .1em;
+  text-transform: uppercase; padding: .2rem .5rem; border: 2px solid currentColor; border-radius: 3px; white-space: nowrap;
+}
+.badge-submitted { color: var(--ok); }
+.badge-not_submitted { color: var(--bad); }
+
+/* ---------- Preview: the card is the letter ---------- */
+.postcard-to { display: flex; justify-content: space-between; gap: .5rem; border-bottom: 1px dashed var(--line-strong);
+  padding-bottom: .6rem; margin-bottom: .9rem; font-size: .92rem; color: var(--muted); }
+.postcard-to b { font-family: var(--mono); color: var(--ink); font-weight: 700; font-size: .92rem; }
+.bubble { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--text); min-height: 5em; }
+
+/* ---------- Recent mail list ---------- */
+.recent { list-style: none; margin: 0 0 1rem; padding: 0; }
+.recent li { display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding: .7rem 0; border-top: 1px solid var(--line); }
+.recent li:first-child { border-top: 0; }
+.link { font-weight: 700; color: var(--ink); display: inline-flex; align-items: center; gap: .35rem; }
+.link .icon { width: 16px; height: 16px; }
+
+/* ---------- Ledger line: totals in the mail log head ---------- */
+.ledger { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0 0 .9rem; font-weight: 700; color: var(--muted); }
+.ledger b { font-family: var(--display); font-size: 1.35rem; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; margin-right: .3rem; }
+.ledger .ok b { color: var(--ok); }
+.ledger .bad b { color: var(--bad); }
+
+/* ---------- Tables: the mail log ---------- */
+.table-wrap { overflow-x: auto; margin: 0 calc(-1 * clamp(20px, 3vw, 32px)); padding: 0 clamp(20px, 3vw, 32px); }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th { text-align: left; font-family: var(--display); font-size: .82rem; font-weight: 700; color: var(--muted); letter-spacing: .03em; padding: .6rem .75rem; border-bottom: 1.5px solid var(--line-strong); white-space: nowrap; }
+td { padding: .85rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+tbody tr:hover td { background: #fafbfe; }
+td.msg { min-width: 240px; max-width: 440px; overflow-wrap: anywhere; }
+td.num { font-variant-numeric: tabular-nums; }
+.actions { display: flex; gap: .5rem; justify-content: flex-end; align-items: center; }
+.actions form { margin: 0; }
+.filter select { width: auto; min-width: 180px; padding-top: .5rem; padding-bottom: .5rem; }
+.note { color: var(--muted); font-size: .9rem; margin-bottom: 1rem; }
+.empty { text-align: center; padding: 2.5rem 1rem; color: var(--muted); }
+.empty .icon { width: 36px; height: 36px; color: var(--line-strong); margin-bottom: .5rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .grid-compose { grid-template-columns: 1fr; }
+  .topbar { gap: .75rem 1.5rem; padding-top: .6rem; padding-bottom: .6rem; }
+}
+@media (max-width: 560px) {
+  .postmark { width: 84px; height: 84px; top: 18px; right: 14px; }
+  .envelope h1, .envelope .lede { max-width: calc(100% - 90px); }
+  .postmark .cancel { display: none; }
+  .recipient-row { flex-direction: column; }
+  .recipient-row select { width: 100%; }
+  .btn-send { width: 100%; }
+  .topbar nav { gap: 0; }
+  .topbar nav a { padding: .45rem .6rem; font-size: .95rem; gap: .35rem; }
+  .topbar nav .icon { width: 16px; height: 16px; }
+  /* Mail log rows stack into entries */
+  .log thead { display: none; }
+  .log, .log tbody { display: block; }
+  .log tr { display: grid; grid-template-columns: 1fr auto; gap: .2rem .75rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+  .log td { display: block; padding: 0; border: 0; min-width: 0; max-width: none; }
+  .log td.when { grid-column: 1; color: var(--muted); font-size: .88rem; }
+  .log td.status { grid-column: 2; grid-row: 1 / span 2; align-self: start; }
+  .log td.to { grid-column: 1; }
+  .log td.msg { grid-column: 1 / -1; margin-top: .25rem; }
+  .log td.parts, .log td.prov { display: none; }
+  .log .nowrap { white-space: normal; }
+  .table-wrap.log-wrap { overflow: visible; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

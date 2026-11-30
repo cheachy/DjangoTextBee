@@ -1,0 +1,197 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.066Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.121Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.174Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.230Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.291Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.346Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.414Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.472Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-ticket-wallet.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.524Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-ticket-wallet.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.581Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-ticket-wallet.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.637Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-ticket-wallet.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.701Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.759Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.816Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.872Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-11-30T07:38:13.928Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, not shipped UI"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "sms_app/static/sms_app/style.css"
+        ],
+        "createdAt": "2026-11-30T07:38:18.334Z",
+        "reason": "agent: patterned airmail chevron edge (.envelope::before) is the signature of the Airmail Letter direction the user picked on the decision page"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-30T07:48:21.566Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, each intentionally in its own candidate world's fonts; not shipped UI"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-30T07:48:21.617Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, each intentionally in its own candidate world's fonts; not shipped UI"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-ticket-wallet.html"
+        ],
+        "createdAt": "2026-11-30T07:48:21.673Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, each intentionally in its own candidate world's fonts; not shipped UI"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-11-30T07:48:21.730Z",
+        "reason": "agent: throwaway decision-round thumbnail sketch, each intentionally in its own candidate world's fonts; not shipped UI"
+      }
+    ]
+  }
+}

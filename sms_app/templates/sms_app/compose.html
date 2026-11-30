@@ -1,0 +1,99 @@
+{% extends 'sms_app/base.html' %}
+{% load static %}
+{% block title %}Send SMS{% endblock %}
+
+{% block content %}
+<div class="grid-compose">
+  <section class="card envelope">
+    {% now "M j" as today %}{% now "Y" as year %}
+    <div class="postmark" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <defs><path id="pm-arc" d="M60 60 m-41 0 a41 41 0 1 1 82 0 a41 41 0 1 1 -82 0"/></defs>
+        <circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="3"/>
+        <circle cx="60" cy="60" r="33" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path class="cancel" d="M-58 44c8-6 16 6 24 0s16 6 24 0M-58 56c8-6 16 6 24 0s16 6 24 0M-58 68c8-6 16 6 24 0s16 6 24 0M-58 80c8-6 16 6 24 0s16 6 24 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <text font-size="10.5" letter-spacing="2.2"><textPath href="#pm-arc" startOffset="2%">TEXTDASH · PILIPINAS · SMS ·</textPath></text>
+        <text x="60" y="59" text-anchor="middle" font-size="13">{{ today|upper }}</text>
+        <text x="60" y="73" text-anchor="middle" font-size="10.5">{{ year }}</text>
+      </svg>
+    </div>
+
+    <h1>Send an SMS</h1>
+    <p class="lede">Messages are sent through the <strong>TextBee</strong> SMS gateway, from our linked Android phone.</p>
+
+    <form method="post" novalidate id="sms-form">
+      {% csrf_token %}
+
+      {% if form.non_field_errors %}
+        <div class="alert alert-error">{{ form.non_field_errors|join:" " }}</div>
+      {% endif %}
+
+      <div class="field {% if form.recipient.errors %}has-error{% endif %}">
+        <label for="{{ form.recipient.id_for_label }}">{{ form.recipient.label }}</label>
+        <div class="recipient-row">
+          {{ form.recipient }}
+          {% if contacts %}
+          <select id="contact-picker" aria-label="Pick a saved contact">
+            <option value="">Contacts…</option>
+            {% for c in contacts %}
+              <option value="{{ c.phone }}">{{ c.name }}</option>
+            {% endfor %}
+          </select>
+          {% endif %}
+        </div>
+        <small class="hint">Philippine mobile number, e.g. 09171234567 or +639171234567</small>
+        {% for e in form.recipient.errors %}<p class="error">{{ e }}</p>{% endfor %}
+      </div>
+
+      <div class="field {% if form.message.errors %}has-error{% endif %}">
+        <label for="{{ form.message.id_for_label }}">{{ form.message.label }}</label>
+        {{ form.message }}
+        <div class="counter" id="counter" aria-live="polite">
+          <span id="count-chars">0 / {{ max_length }} characters</span>
+          <span class="parts"><span id="count-parts">0 SMS parts</span> <span class="cells" id="parts-cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></span>
+        </div>
+        {% for e in form.message.errors %}<p class="error">{{ e }}</p>{% endfor %}
+      </div>
+
+      <div class="form-foot">
+        <button type="submit" class="btn btn-send" id="send-btn">
+          <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg> <span>Send SMS</span>
+        </button>
+        <span class="muted">"Submitted" means TextBee accepted it, not that it was delivered.</span>
+      </div>
+    </form>
+  </section>
+
+  <aside class="side">
+    <div class="card">
+      <h2>Preview</h2>
+      <div class="postcard-to"><span>To</span> <b id="preview-to">—</b></div>
+      <div class="bubble" id="preview-body"><span class="muted">Your message will appear here.</span></div>
+    </div>
+
+    <div class="card">
+      <h2>Recent mail</h2>
+      {% if recent %}
+        <ul class="recent">
+          {% for m in recent %}
+            <li>
+              <span>
+                <span class="mono">{{ m.recipient }}</span><br>
+                <small class="muted">{{ m.created_at|date:"M j, g:i A" }}</small>
+              </span>
+              <span class="badge badge-{{ m.status }}">{{ m.get_status_display }}</span>
+            </li>
+          {% endfor %}
+        </ul>
+        <a href="{% url 'sms_app:history' %}" class="link">View full history <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      {% else %}
+        <p class="muted">No messages sent yet. Your first one will show up here.</p>
+      {% endif %}
+    </div>
+  </aside>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'sms_app/compose.js' %}"></script>
+{% endblock %}
