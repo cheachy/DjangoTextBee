@@ -18,8 +18,6 @@ TextDash is a Django web application that lets a user type a recipient's phone n
 | _Lavieen Alvarez_ | User interface (templates, CSS, JS), forms, validation and user feedback |
 | _Axcel Rey Necesito_ | TextBee integration, automated tests, README and demo video |
 
-> Replace the names above. Each member should commit their own part so the GitHub history shows the contributions.
-
 ---
 
 ## Main features
