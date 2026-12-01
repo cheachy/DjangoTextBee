@@ -86,10 +86,39 @@ def contacts(request):
             return redirect('sms_app:contacts')
     else:
         form = ContactForm()
+
+    edit_contact_obj = None
+    edit_form = None
+    edit_pk = request.GET.get('edit')
+    if edit_pk and edit_pk.isdigit():
+        edit_contact_obj = Contact.objects.filter(pk=edit_pk).first()
+        if edit_contact_obj:
+            edit_form = ContactForm(instance=edit_contact_obj)
+
     return render(request, 'sms_app/contacts.html', {
         'form': form,
         'contacts': Contact.objects.all(),
+        'edit_contact': edit_contact_obj,
+        'edit_form': edit_form,
     })
+
+
+def edit_contact(request, pk):
+    contact = get_object_or_404(Contact, pk=pk)
+    if request.method == 'POST':
+        form = ContactForm(request.POST, instance=contact)
+        if form.is_valid():
+            form.save()
+            messages.success(request, f'Updated {contact.name}.')
+            return redirect('sms_app:contacts')
+        all_contacts = Contact.objects.all()
+        return render(request, 'sms_app/contacts.html', {
+            'form': ContactForm(),
+            'edit_form': form,
+            'edit_contact': contact,
+            'contacts': all_contacts,
+        })
+    return redirect('sms_app:contacts')
 
 
 @require_POST

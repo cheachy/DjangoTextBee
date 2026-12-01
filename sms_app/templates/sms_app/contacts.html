@@ -23,6 +23,7 @@
               <div class="actions">
                 <a class="btn btn-small" href="{% url 'sms_app:compose' %}?contact={{ c.pk }}">
                   <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg> Message</a>
+                <a class="btn btn-small btn-ghost" href="{% url 'sms_app:contacts' %}?edit={{ c.pk }}">Edit</a>
                 <form method="post" action="{% url 'sms_app:delete_contact' c.pk %}">
                   {% csrf_token %}
                   <button class="btn btn-small btn-ghost">Delete</button>
@@ -43,6 +44,25 @@
   </section>
 
   <aside class="side">
+    {% if edit_contact %}
+    <div class="card">
+      <h2>Edit contact</h2>
+      <form method="post" action="{% url 'sms_app:edit_contact' edit_contact.pk %}" novalidate>
+        {% csrf_token %}
+        {% for field in edit_form %}
+          <div class="field {% if field.errors %}has-error{% endif %}">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {{ field }}
+            {% for e in field.errors %}<p class="error">{{ e }}</p>{% endfor %}
+          </div>
+        {% endfor %}
+        <div class="actions">
+          <button type="submit" class="btn">Save changes</button>
+          <a class="btn btn-ghost" href="{% url 'sms_app:contacts' %}">Cancel</a>
+        </div>
+      </form>
+    </div>
+    {% else %}
     <div class="card">
       <h2>Add contact</h2>
       <form method="post" novalidate>
@@ -57,6 +77,7 @@
         <button type="submit" class="btn">Save contact</button>
       </form>
     </div>
+    {% endif %}
   </aside>
 </div>
 {% endblock %}
